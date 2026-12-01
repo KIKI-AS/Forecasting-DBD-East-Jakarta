@@ -74,3 +74,12 @@ Code comments are written in Indonesian; variable names and outputs are in Engli
 ## Citation
 
 If you use the data or code, please cite the article (citation to be added on publication) and the original data providers.
+
+## Archiving on Zenodo (DOI)
+
+This repository contains `.zenodo.json` and `CITATION.cff`, so Zenodo can archive it automatically:
+
+1. Sign in at <https://zenodo.org> with GitHub.
+2. Open *GitHub* in the Zenodo account menu and switch this repository **on**.
+3. On GitHub, create a release (for example `v1.0.0`).
+4. Zenodo then issues a DOI (`10.5281/zenodo.…`). Add it to this README and to the manuscript.

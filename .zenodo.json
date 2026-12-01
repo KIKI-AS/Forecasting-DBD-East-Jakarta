@@ -1,0 +1,11 @@
+{
+  "title": "Forecasting DBD (dengue) cases in East Jakarta: data and analysis code",
+  "upload_type": "software",
+  "description": "Daily and weekly dengue case counts for East Jakarta (2017-2025) with NASA POWER weather data, and the single analysis script used for the manuscript 'Probabilistic Forecasting of Weekly Dengue Cases in East Jakarta Using Count Models, Recurrent Networks, and Forecast Ensembles'.",
+  "creators": [
+    {"name": "Nofriyadi, Rizki", "affiliation": "Universitas Negeri Surabaya"},
+    {"name": "Sofro, A'yunin", "affiliation": "Universitas Negeri Surabaya"}
+  ],
+  "keywords": ["dengue", "probabilistic forecasting", "negative binomial", "INGARCH", "recurrent neural networks", "ensemble forecasting"],
+  "license": "CC-BY-4.0"
+}
