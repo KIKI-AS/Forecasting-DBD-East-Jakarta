@@ -1,0 +1,9 @@
+lebih_baik,1,2
+INGARCH-NB,5.0,4.0
+BiLSTM-NB,1.0,0.0
+LSTM-NB,0.0,0.0
+GRU-NB,4.0,1.0
+Renewal-NB,0.0,0.0
+Renewal-NB+Iklim,0.0,0.0
+NB-GLM,4.0,0.0
+NB-GLM+Iklim,4.0,0.0

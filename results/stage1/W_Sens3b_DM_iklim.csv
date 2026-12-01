@@ -1,0 +1,9 @@
+perbandingan,h,n,mean_diff,dm,p
+NB-GLM+Iklim(lag 4-12) vs NB-GLM,1,313,-0.0385,-1.9343,0.054
+NB-GLM+Iklim vs NB-GLM,1,313,-0.0008,-0.045,0.9642
+NB-GLM+Iklim(lag 4-12) vs NB-GLM,2,312,-0.0751,-2.2675,0.024
+NB-GLM+Iklim vs NB-GLM,2,312,-0.0068,-0.296,0.7674
+NB-GLM+Iklim(lag 4-12) vs NB-GLM,3,311,-0.1216,-2.2269,0.0267
+NB-GLM+Iklim vs NB-GLM,3,311,-0.0295,-1.1298,0.2595
+NB-GLM+Iklim(lag 4-12) vs NB-GLM,4,310,-0.1654,-2.1589,0.0316
+NB-GLM+Iklim vs NB-GLM,4,310,-0.0096,-0.2877,0.7738

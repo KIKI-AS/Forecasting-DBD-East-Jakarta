@@ -1,0 +1,13 @@
+perbandingan,h,n,lebih_baik,mean_diff,dm,p
+NB-GLM+Iklim vs NB-GLM,1,313,NB-GLM,-0.0008,-0.045,0.9642
+NB-GLM+Iklim vs NB-GLM,2,312,NB-GLM,-0.0068,-0.296,0.7674
+NB-GLM+Iklim vs NB-GLM,3,311,NB-GLM,-0.0295,-1.1298,0.2595
+NB-GLM+Iklim vs NB-GLM,4,310,NB-GLM,-0.0096,-0.2877,0.7738
+INGARCH-NB+Iklim vs INGARCH-NB,1,313,INGARCH-NB,-0.001,-0.0707,0.9436
+INGARCH-NB+Iklim vs INGARCH-NB,2,312,INGARCH-NB,-0.0188,-0.6822,0.4956
+INGARCH-NB+Iklim vs INGARCH-NB,3,311,INGARCH-NB,-0.046,-1.0537,0.2928
+INGARCH-NB+Iklim vs INGARCH-NB,4,310,INGARCH-NB,-0.0443,-0.8158,0.4152
+Renewal-NB(ρ)+Iklim vs Renewal-NB(ρ),1,313,Renewal-NB(ρ)+Iklim,0.0033,0.2809,0.7789
+Renewal-NB(ρ)+Iklim vs Renewal-NB(ρ),2,312,Renewal-NB(ρ),-0.0035,-0.1783,0.8586
+Renewal-NB(ρ)+Iklim vs Renewal-NB(ρ),3,311,Renewal-NB(ρ),-0.0154,-0.5435,0.5872
+Renewal-NB(ρ)+Iklim vs Renewal-NB(ρ),4,310,Renewal-NB(ρ),-0.0105,-0.31,0.7567

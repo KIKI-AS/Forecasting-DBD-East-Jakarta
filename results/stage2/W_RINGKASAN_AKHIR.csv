@@ -1,0 +1,5 @@
+h,terbaik_skor_log,skor,kedua,skor_kedua,anggota_MCS90,terbaik_Brier,brier,cakupan90_terdekat
+1,INGARCH-NB,-4.145,INGARCH-NB+Iklim,-4.146,"INGARCH-NB, INGARCH-NB+Iklim, Renewal-NB(ρ), Renewal-NB(ρ)+Iklim, NB-GLM, NB-GLM+Iklim, ENS-Rata, ENS-INGARCH+GRU, ENS-EM",INGARCH-NB+Iklim,0.0486,Renewal-NB(ρ)+Iklim
+2,INGARCH-NB,-4.357,ENS-INGARCH+GRU,-4.361,"INGARCH-NB, INGARCH-NB+Iklim, Renewal-NB(ρ), Renewal-NB(ρ)+Iklim, NB-GLM, NB-GLM+Iklim, ENS-Rata, ENS-INGARCH+GRU, ENS-EM",INGARCH-NB+Iklim,0.0649,ENS-EM
+3,ENS-Rata,-4.5,ENS-INGARCH+GRU,-4.522,"INGARCH-NB, INGARCH-NB+Iklim, BiLSTM-NB, Renewal-NB(ρ), Renewal-NB(ρ)+Iklim, NB-GLM, NB-GLM+Iklim, ENS-Rata, ENS-INGARCH+GRU, ENS-EM",ENS-Rata,0.0748,ENS-EM
+4,ENS-Rata,-4.618,ENS-INGARCH+GRU,-4.627,"INGARCH-NB, INGARCH-NB+Iklim, BiLSTM-NB, GRU-NB, Renewal-NB(ρ), Renewal-NB(ρ)+Iklim, NB-GLM, NB-GLM+Iklim, ENS-Rata, ENS-INGARCH+GRU, ENS-EM",ENS-Rata,0.0872,ENS-EM

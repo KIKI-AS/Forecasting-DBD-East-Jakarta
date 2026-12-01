@@ -1,0 +1,7 @@
+perbandingan,h,n,lebih_baik,mean_diff,dm,p
+NB-GLM+Iklim vs NB-GLM,1,60,NB-GLM,-0.0473,-0.6923,0.4915
+NB-GLM+Iklim vs NB-GLM,2,59,NB-GLM,-0.2529,-1.4691,0.1472
+NB-GLM+Iklim vs NB-GLM,3,58,NB-GLM,-0.3621,-1.2128,0.2302
+Renewal-NB+Iklim vs Renewal-NB,1,60,Renewal-NB,-0.0084,-0.2338,0.816
+Renewal-NB+Iklim vs Renewal-NB,2,59,Renewal-NB,-0.0629,-0.7959,0.4293
+Renewal-NB+Iklim vs Renewal-NB,3,58,Renewal-NB,-0.0845,-0.8135,0.4193

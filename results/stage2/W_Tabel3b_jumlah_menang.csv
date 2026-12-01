@@ -1,0 +1,13 @@
+lebih_baik,1,2,3
+INGARCH-NB,3.0,1.0,0.0
+INGARCH-NB+Iklim,3.0,0.0,0.0
+BiLSTM-NB,0.0,0.0,0.0
+LSTM-NB,0.0,0.0,0.0
+GRU-NB,1.0,1.0,0.0
+Renewal-NB(ρ),2.0,0.0,0.0
+Renewal-NB(ρ)+Iklim,2.0,0.0,0.0
+NB-GLM,1.0,0.0,0.0
+NB-GLM+Iklim,1.0,0.0,0.0
+ENS-Rata,3.0,2.0,1.0
+ENS-INGARCH+GRU,3.0,2.0,0.0
+ENS-EM,3.0,1.0,0.0
